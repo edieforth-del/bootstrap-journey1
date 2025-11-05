@@ -1,0 +1,7 @@
+:root {
+    --primary:rgb(33, 94, 33);
+    --error:rgb(213, 43, 43);
+}
+.bg-primary {
+    background-color: var(--primary) !important;
+}
